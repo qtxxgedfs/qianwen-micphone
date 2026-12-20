@@ -1,0 +1,10 @@
+# Local registry exports, logs, and script backups
+backups/
+*.log
+*.reg
+
+# Editors / operating systems
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
